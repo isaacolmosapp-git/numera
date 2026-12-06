@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Loan & Monthly Payment Calculator (Amortized & Simple) — Numera</title>
-  <meta name="description" content="Calculate your fixed monthly loan payment under standard amortized (reducing balance) or simple flat-rate interest, with annual or monthly rates.">
+  <title>Loan & Monthly Payment Calculator (Amortization Schedule) — Numera</title>
+  <meta name="description" content="Free monthly loan payment calculator with amortization schedule. Compare amortized (reducing balance) vs. simple interest for 36, 48, or 60-month loans and export to Excel or PDF.">
   <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <link rel="manifest" href="../../manifest.json">
@@ -21,7 +21,7 @@
         "@type": "WebApplication",
         "name": "Loan & Monthly Payment Calculator — Numera",
         "url": "https://numeratools.com/en/finance/loan-calculator.html",
-        "description": "Calculate your fixed monthly loan payment under standard amortized (reducing balance) or simple flat-rate interest, with annual or monthly rates.",
+        "description": "Free monthly loan payment calculator with amortization schedule. Compare amortized (reducing balance) vs. simple interest for 36, 48, or 60-month loans and export to Excel or PDF.",
         "applicationCategory": "FinanceApplication",
         "operatingSystem": "All",
         "inLanguage": "en",
@@ -36,10 +36,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is the difference between the French amortization system and simple interest?",
+            "name": "What is the difference between an amortized loan (French system) and simple interest?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Under the French system, monthly interest is calculated solely on the remaining unpaid principal balance, resulting in lower total interest. Under simple (flat-rate) interest, interest is calculated on the full initial loan amount across the entire term, leading to a higher monthly payment."
+              "text": "Under a standard amortized loan (French system), monthly interest is calculated solely on the remaining unpaid principal balance, resulting in lower total interest. Under simple (flat-rate) interest, interest is calculated on the full initial loan amount across the entire term, leading to a higher monthly payment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I calculate the monthly payment on a 5-year (60-month) loan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Enter your loan principal, annual interest rate, and set the term to 5 years (or 60 months). For example, a $20,000 amortized loan over 60 months at 7% APR results in a fixed monthly payment of $396.02 and $3,761.44 in total interest, with a full month-by-month schedule ready to export to Excel or PDF."
             }
           },
           {
@@ -47,7 +55,7 @@
             "name": "How can I reduce the total cost of a loan?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can lower total interest by choosing a shorter repayment term, selecting loans calculated on a declining balance (French system), or making extra principal-only payments to shrink the balance on which future interest accrues."
+              "text": "You can lower total interest by choosing a shorter repayment term (such as 36 or 48 months instead of 60), selecting loans calculated on a declining balance, or making extra principal-only payments to shrink the balance on which future interest accrues."
             }
           },
           {
@@ -211,34 +219,38 @@
     </div>
 
     <article class="seo-content">
-      <h2>French Amortization System vs. Simple Interest in Loans</h2>
-      <p>When applying for a personal, auto, mortgage, or business loan, the amortization method determines how much interest you will pay on top of the borrowed principal. This tool lets you compare both common structures in seconds and export the full repayment schedule to Excel or PDF:</p>
+      <h2>Amortized Loan (Reducing Balance) vs. Simple Interest Calculator</h2>
+      <p>Whether you are estimating a personal, auto, mortgage, or small business loan, the repayment method determines how much total interest you will pay on top of the borrowed principal. This monthly payment calculator lets you simulate terms in years or months (such as 36, 48, or 60 months), compare interest structures, and export a formatted repayment schedule to Excel (.xlsx) or PDF:</p>
       <ul>
-        <li><strong>French System (Declining Balance):</strong> The standard used by banks and regulated lenders. You pay a fixed monthly installment throughout the loan term, while interest each month is calculated strictly on the remaining unpaid principal. Early payments go mostly toward interest; later payments pay down principal faster.</li>
+        <li><strong>Standard Amortized Loan / French System (Declining Balance):</strong> The standard used by banks, credit unions, and regulated lenders. You pay a fixed monthly installment throughout the loan term, while interest each month is calculated strictly on the remaining unpaid principal. Early payments go mostly toward interest; later payments pay down principal faster.</li>
         <li><strong>Simple Interest (Flat-Rate Linear Payment):</strong> Common in retail installment plans, equipment financing, or direct private loans. Interest is calculated on 100% of the initial principal across the entire term regardless of monthly repayments, making the effective borrowing cost significantly higher.</li>
       </ul>
 
       <h3>Practical Example: $5,000 Loan Over 24 Months at 12% Annual Interest</h3>
       <p>Suppose you borrow <strong>$5,000</strong> for <strong>2 years (24 months)</strong> at a <strong>12% annual rate</strong> (1% per month). Here is how the numbers compare under each method:</p>
       <ul>
-        <li><strong>French System:</strong> Your monthly payment is <strong>$235.37</strong>. Over 24 months, you pay <strong>$648.82</strong> in total interest (total repayment of <strong>$5,648.82</strong>).</li>
+        <li><strong>Amortized (French System):</strong> Your fixed monthly payment is <strong>$235.37</strong>. Over 24 months, you pay <strong>$648.82</strong> in total interest (total repayment of <strong>$5,648.82</strong>).</li>
         <li><strong>Simple Interest:</strong> Fixed interest equals $5,000 × 12% × 2 years = <strong>$1,200.00</strong>. Your monthly payment rises to <strong>$258.33</strong> and total repayment reaches <strong>$6,200.00</strong> (nearly double the interest cost).</li>
       </ul>
       <p>Before taking on a fixed monthly installment, make sure it fits comfortably within your income using our <a href="monthly-budget.html">50/30/20 Monthly Budget Calculator</a>, or plan a larger down payment with the <a href="savings-goal.html">Savings Goal Calculator</a>.</p>
 
-      <h3>Formulas Used</h3>
-      <div class="formula-box">French: Payment = P × [ r(1 + r)^n ] / [ (1 + r)^n - 1 ]<br>Simple: Payment = [ P + (P × r × n) ] / n</div>
+      <h3>Monthly Loan Payment Formulas</h3>
+      <div class="formula-box">Amortized (French): Payment = P × [ r(1 + r)^n ] / [ (1 + r)^n - 1 ]<br>Simple Interest: Payment = [ P + (P × r × n) ] / n</div>
       <p>Where <strong>P</strong> is the loan principal, <strong>r</strong> is the monthly interest rate in decimal form (e.g., 1% = 0.01), and <strong>n</strong> is the total number of monthly installments.</p>
 
       <h3>Frequently Asked Questions</h3>
       <div class="faq-list">
         <details class="faq-item">
-          <summary>What is the difference between the French amortization system and simple interest?</summary>
-          <p>Under the French system, monthly interest is calculated solely on the remaining unpaid principal balance, resulting in lower total interest. Under simple (flat-rate) interest, interest is calculated on the full initial loan amount across the entire term, leading to a higher monthly payment.</p>
+          <summary>What is the difference between an amortized loan (French system) and simple interest?</summary>
+          <p>Under a standard amortized loan (French system), monthly interest is calculated solely on the remaining unpaid principal balance, resulting in lower total interest. Under simple (flat-rate) interest, interest is calculated on the full initial loan amount across the entire term, leading to a higher monthly payment.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I calculate the monthly payment on a 5-year (60-month) loan?</summary>
+          <p>Enter your loan principal, annual interest rate, and set the term to 5 years (or 60 months). For example, a $20,000 amortized loan over 60 months at 7% APR results in a fixed monthly payment of $396.02 and $3,761.44 in total interest, with a full month-by-month schedule ready to export to Excel or PDF.</p>
         </details>
         <details class="faq-item">
           <summary>How can I reduce the total cost of a loan?</summary>
-          <p>You can lower total interest by choosing a shorter repayment term, selecting loans calculated on a declining balance (French system), or making extra principal-only payments to shrink the balance on which future interest accrues.</p>
+          <p>You can lower total interest by choosing a shorter repayment term (such as 36 or 48 months instead of 60), selecting loans calculated on a declining balance, or making extra principal-only payments to shrink the balance on which future interest accrues.</p>
         </details>
         <details class="faq-item">
           <summary>How do you convert an annual interest rate to a monthly rate?</summary>
