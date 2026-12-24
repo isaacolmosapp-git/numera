@@ -1,3 +1,8 @@
+# Home / Índices
+/index.html / 301
+/en/index.html /en/ 301
+
+# Finanzas (Inglés)
 /en/finance/loan-calculator.html /en/finance/loan-calculator 301
 /en/finance/monthly-budget.html /en/finance/monthly-budget 301
 /en/finance/percentage-calculator.html /en/finance/percentage-calculator 301
@@ -5,7 +10,9 @@
 /en/finance/savings-goal.html /en/finance/savings-goal 301
 /en/finance/roi-calculator.html /en/finance/roi-calculator 301
 /en/finance/profit-margin.html /en/finance/profit-margin 301
+/en/finance/compound-interest.html /en/finance/compound-interest 301
 
+# Finanzas (Español)
 /finanzas/calculadora-prestamos.html /finanzas/calculadora-prestamos 301
 /finanzas/presupuesto-mensual.html /finanzas/presupuesto-mensual 301
 /finanzas/calculadora-porcentajes.html /finanzas/calculadora-porcentajes 301
@@ -14,4 +21,9 @@
 /finanzas/calculadora-roi.html /finanzas/calculadora-roi 301
 /finanzas/margen-ganancia.html /finanzas/margen-ganancia 301
 /finanzas/interes-compuesto.html /finanzas/interes-compuesto 301
-/en/index.html /en/ 301
+
+# Legales
+/legal/privacidad.html /legal/privacidad 301
+/legal/privacy.html /legal/privacy 301
+/legal/contacto.html /legal/contacto 301
+/legal/contact.html /legal/contact 301
